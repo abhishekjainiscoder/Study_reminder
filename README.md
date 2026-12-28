@@ -5,10 +5,8 @@ No ads, no login, no internet permission.
 
 ## Build status
 
-This code has **not been compiled as an Android app or run on a phone**. It was
-written without access to an Android SDK. Only the scheduling logic
-(`Schedule.kt` and its 8 unit tests) was compiled and run. Expect that the first
-build could show an error. If it does, send the error text to get it fixed.
+Builds on GitHub Actions, including the 8 scheduling tests. It has **not been
+tested on a phone**; use `TEST_CHECKLIST.md`.
 
 ## Build the APK
 
